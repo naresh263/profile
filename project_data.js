@@ -1,4 +1,17 @@
 var project_data = {
+    'asus':{
+        "project_name":"Asus India Pvt Ltd",
+        "logo":"asus-logo.png", //image will be 330*220
+        "url":"",
+        "private_reason":'0',
+        "organization":"Asus India",
+        "short_description":"Asus devices repair systems",
+        "description":"Asus uses multiple systems for handing device repair and return.",
+        'screenshots':[
+            
+            
+        ]
+    },
     'cs':{
         "project_name":"Chartered Studies",
         "logo":"project_thumb.png", //image will be 330*220
